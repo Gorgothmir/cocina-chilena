@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cocina Chilena</title>
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+<header><h1>🥩 Cocina Chilena</h1><p>Decide qué cocinar, compra sin dudas y recuerda lo que sí resultó.</p><div class="chips tabs" id="tabs"></div></header>
+<main id="v1">
+<aside class="panel">
+  <div class="chips" id="fmode" style="margin-bottom:12px"></div><h2>¿Qué tienes?</h2>
+  <h3>Método de cocción</h3><div class="chips" id="fm"></div>
+  <h3>Tiempo disponible</h3><div class="chips" id="ft"></div>
+  <h3>Presupuesto (referencial)</h3><div class="chips" id="fb"></div>
+  <h3>Corte que tengo a mano</h3>
+  <select id="fc"></select>
+  <button class="link" id="reset">Limpiar todo</button>
+</aside>
+<section class="panel"><h2 id="rtitle">Opciones</h2><div class="chips" id="fg" style="margin-bottom:12px"></div><div class="grid" id="results"></div></section>
+<section class="panel" id="detail"><div class="empty">Elige una opción para ver los pasos y el temporizador.</div></section>
+</main>
+<main id="v2" class="two" hidden>
+<div class="bar"><input id="mq" type="search" placeholder="Busca un corte: Asiento, Abastero, Posta..." autocomplete="off"><div class="chips" id="mplans"></div></div>
+<section class="panel"><div class="mut" id="mcount" style="margin-bottom:10px"></div><div class="grid" id="mgrid"></div></section>
+<aside class="panel" id="mdetail"></aside>
+</main>
+<main id="v3" class="bt" hidden>
+<section class="panel f"><h2>Ficha exprés</h2>
+<label>Corte</label><select id="bc"></select>
+<label>Método</label><div class="chips" id="bm"></div>
+<div class="row2"><div><label>Minutos (opcional)</label><input id="bmin" type="number" min="1" max="999"></div><div><label>Personas (opcional)</label><input id="bpe" type="number" min="1" max="99"></div></div>
+<label>¿Cómo quedó?</label><div class="chips" id="bstar"></div>
+<label>Nota de 1 línea</label><input id="bnote" maxlength="140" placeholder="Súper blando en olla, faltó sal. Rindió para 4">
+<label>Foto (opcional)</label><input id="bph" type="file" accept="image/*"><img id="bprev" alt="" hidden>
+<div id="bhint"></div>
+<div style="margin-top:14px;display:flex;gap:10px;align-items:center"><button class="btn" id="bsave">Guardar</button><span class="mut" id="bmsg"></span></div>
+</section>
+<section class="panel"><h2>Mi bitácora</h2><div class="chips" id="bfilt" style="margin-bottom:6px"></div><div id="blist"></div><p class="mut">Tus notas se guardan solo en este navegador y dispositivo.</p></section>
+</main>
+<script src="./js/app.js"></script>
+</body>
+</html>
